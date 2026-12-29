@@ -64,3 +64,11 @@ h2,h3{letter-spacing:-.025em;font-weight:800;font-variation-settings:"wdth" 92}h
 @media(max-width:900px) and (max-height:480px){:root{--view:80svh}.stage{position:relative;top:0}.proj{scroll-margin-top:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.stage,.nav,.shots{display:none}.plant{display:block;background:none;color:#000}.proj{min-height:0}}
+
+/* The opening stage travels with the hero; the project stage is clipped to the
+   actual space below the scrolling facts panel, without resizing the GPU canvas. */
+@media(min-width:901px){
+  .stage.all{transform:translateY(var(--plant-shift,0px));clip-path:inset(0 0 var(--plate) 0)}
+  .stage.set{clip-path:inset(var(--plant-inset,0px) 0 0 0)}
+  .stage.set .still{top:var(--plant-inset,0px);height:calc(100% - var(--under) - var(--plant-inset,0px))}
+}
