@@ -1,117 +1,22 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b1115">
-<title>Ibrahim Ali Ghanim | Mechatronics, SCADA & Intelligent Systems</title>
-<meta name="description" content="Portfolio of Ibrahim Ali Ghanim — Mechatronics Engineer focused on industrial automation, SCADA, AI, backend systems and embedded technologies. Founder of a digital application in the Iraqi market and K12NET Representative in Iraq.">
-<meta property="og:title" content="Ibrahim Ali Ghanim | Industrial Automation & Intelligent Systems">
-<meta property="og:description" content="SCADA, automation, AI, backend engineering, robotics and multidisciplinary engineering projects.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ibrahim4u.cfd/">
-<meta property="og:image" content="https://ibrahim4u.cfd/og-preview.png">
-<meta name="twitter:card" content="summary_large_image">
-<style>
-:root{--bg:#0b1115;--surface:#111a20;--surface2:#162128;--text:#edf3f1;--muted:#91a0a5;--dim:#66777e;--line:rgba(255,255,255,.075);--accent:#25d0ad;--accent2:#5edbc2;--max:1180px;--r:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.container{width:min(var(--max),calc(100% - 44px));margin:auto}.section{padding:94px 0;border-top:1px solid var(--line)}.kicker{color:var(--accent);font-size:11px;font-weight:850;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}.section-head{display:grid;grid-template-columns:1fr minmax(280px,430px);gap:40px;align-items:end;margin-bottom:34px}.section-head h2{margin:0;font-size:clamp(38px,5vw,54px);line-height:1;letter-spacing:-.045em}.section-head p{margin:0;color:var(--muted);font-size:13px;justify-self:end;max-width:430px}
-.header{position:fixed;z-index:100;inset:0 0 auto;height:70px;background:rgba(11,17,21,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px}.brand-mark{width:38px;height:38px;border:1px solid rgba(37,208,173,.4);border-radius:11px;display:grid;place-items:center;color:var(--accent);font-weight:900;font-size:11px;background:rgba(37,208,173,.05)}.brand strong{font-size:13px}.nav-links{display:flex;gap:26px}.nav-links a{font-size:11px;color:#b8c4c1;font-weight:650}.nav-links a:hover{color:var(--accent)}
-.hero{min-height:100vh;display:flex;align-items:center;padding:126px 0 70px}.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.9fr);gap:68px;align-items:center}.hello{color:var(--accent);font-size:11px;font-weight:850;letter-spacing:.18em;display:flex;align-items:center;gap:12px}.hello:before{content:"";width:30px;height:1px;background:var(--accent)}h1{font-size:clamp(66px,7vw,100px);line-height:.91;letter-spacing:-.066em;margin:18px 0 0}.hero-role{margin-top:25px;color:var(--accent);font-size:12px;font-weight:850;letter-spacing:.14em}.hero-focus{font-size:21px;margin-top:7px}.hero-focus b{color:var(--accent)}.hero-summary{color:#a9b5b8;max-width:660px;margin:22px 0 0;font-size:15px}.hero-actions{display:flex;gap:11px;margin-top:28px;flex-wrap:wrap}.btn{min-height:48px;padding:0 19px;border:1px solid var(--line);border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:800}.btn-primary{background:var(--accent);border-color:var(--accent);color:#06110e}.btn:hover{transform:translateY(-1px)}.socials{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px}.socials a{font-size:10.5px;color:#819197}.socials a:hover{color:var(--accent)}
-.portrait-stage{position:relative;min-height:540px;display:grid;place-items:center}.portrait-bg{position:absolute;inset:6% 6% 5% 9%;border-radius:46px;background:linear-gradient(145deg,#29dab7,#1fbf9e 55%,#159b82);transform:rotate(7deg);box-shadow:0 30px 100px rgba(37,208,173,.09)}.portrait-card{position:relative;z-index:2;width:min(510px,100%);height:545px;display:flex;align-items:flex-end}.portrait-card img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 20px 30px rgba(0,0,0,.38))}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px}.about-title{font-size:clamp(42px,5vw,58px);line-height:1.02;letter-spacing:-.05em;margin:0}.about-title span{color:var(--accent)}.about-copy{color:#a5b1b4;font-size:14px;max-width:680px}.focus-list{border-top:1px solid var(--line)}.focus{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}.focus>span{color:var(--accent);font-size:10px;font-weight:850}.focus h3{margin:0;font-size:15px}.focus p{margin:4px 0 0;color:#73838a;font-size:11px}.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:6px;padding-top:25px}.stat{padding:0 25px}.stat:first-child{padding-left:0}.stat+.stat{border-left:1px solid var(--line)}.stat strong{font-size:27px;display:block}.stat span{font-size:10px;color:#7f8f95}
-.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.lead-card{padding:28px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(150deg,rgba(37,208,173,.07),rgba(255,255,255,.012))}.lead-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.lead-card small{color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.08em}.lead-card h3{font-size:23px;line-height:1.2;margin:8px 0}.lead-card p{color:#93a1a6;font-size:13px;margin:0}.pill{border:1px solid rgba(37,208,173,.28);background:rgba(37,208,173,.08);color:var(--accent);font-size:9px;font-weight:800;border-radius:999px;padding:5px 9px;white-space:nowrap;align-self:flex-start;line-height:1.2;height:auto;min-height:0}.lead-facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.lead-facts span{font-size:9px;color:#7c8d93}
-.featured-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.featured-card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:rgba(255,255,255,.012)}.featured-media{aspect-ratio:16/9;background:#0d151a;overflow:hidden}.featured-media img{width:100%;height:100%;object-fit:cover;transition:.25s}.featured-card:hover img{transform:scale(1.018)}.featured-body{padding:21px}.meta{color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.07em}.featured-card h3{font-size:20px;line-height:1.28;margin:7px 0 0}.featured-card p{font-size:12px;color:#8c9ba0;margin:8px 0 0}.tech{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.tech span{font-size:8.5px;color:#7e8d92;border:1px solid var(--line);border-radius:6px;padding:4px 7px}.card-link{display:inline-flex;margin-top:15px;color:#c4cfcc;font-size:10px;font-weight:800}.card-link:hover{color:var(--accent)}
-.exp-list{display:grid;gap:22px}.exp{display:grid;grid-template-columns:minmax(260px,.8fr) 1.2fr;gap:50px;padding-bottom:22px;border-bottom:1px solid var(--line)}.exp h3{margin:0;font-size:18px}.exp .org{font-size:12px;color:#7f9096;margin-top:4px}.exp time{display:block;color:var(--accent);font-size:10px;font-weight:800;margin-bottom:6px}.exp p{margin:0;color:#94a2a7;font-size:13px}.mini{display:flex;gap:10px;flex-wrap:wrap;margin-top:9px}.mini span{font-size:9px;color:#64757b}
-.tool-grid{display:grid;gap:0}.tool{display:grid;grid-template-columns:42px .85fr 1.15fr;gap:20px;padding:19px 0;border-bottom:1px solid var(--line)}.tool>span{color:var(--accent);font-size:9px;font-weight:850}.tool h3{margin:0;font-size:15px}.tool p{margin:0;color:#87979c;font-size:12px}.edu{display:flex;align-items:end;justify-content:space-between;gap:30px}.edu h2{font-size:38px;line-height:1.08;letter-spacing:-.04em;margin:4px 0 0}.edu-facts{display:flex;gap:25px;color:#859499;font-size:11px;flex-wrap:wrap}.edu-facts strong{color:#d1dad7}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.project{padding:18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.012)}.project small{font-size:8.5px;color:var(--accent);font-weight:850}.project h3{font-size:15px;line-height:1.35;margin:8px 0 0}.project p{font-size:11px;color:#839399;margin:7px 0 0}.project a{font-size:9.5px;font-weight:800;color:#b5c0bd;display:inline-flex;margin-top:12px}.project a:hover{color:var(--accent)}
-.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}.contact h2{font-size:clamp(42px,5vw,58px);line-height:1;letter-spacing:-.05em;margin:0}.contact p{color:#92a1a6;font-size:13px;max-width:620px}.contact-links{border-top:1px solid var(--line)}.contact-links a{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:12px}.contact-links span{font-size:10px;color:#728188}.footer{margin-top:55px;border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;color:#5e6f75;font-size:9.5px}
-@media(max-width:800px){.container{width:calc(100% - 30px)}.nav-links{display:none}.hero{min-height:auto;padding-top:100px}.hero-grid{grid-template-columns:1fr;gap:20px}.portrait-stage{min-height:330px;max-width:340px;margin:auto}.portrait-card{height:340px}.portrait-bg{inset:8% 8% 6%}.section{padding:72px 0}.section-head,.about-grid,.contact-grid{grid-template-columns:1fr;gap:20px}.section-head p{justify-self:start}.lead-grid,.featured-grid,.projects{grid-template-columns:1fr}.exp{grid-template-columns:1fr;gap:7px}.tool{grid-template-columns:30px 1fr}.tool p{grid-column:2}.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:0 10px}.edu{align-items:start;flex-direction:column}.hero h1,h1{font-size:clamp(48px,15vw,68px)}}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ibrahim Ali Ghanim | Mechatronics Engineer &amp; Visual Creator</title>
+<meta name="description" content="Ibrahim Ali Ghanim, a mechatronics engineer and visual creator in Baghdad. Automation, SCADA and robotics on one side; film, motion design and photography on the other.">
+<meta name="theme-color" content="#262C30"><link rel="canonical" href="https://ibrahim4u.cfd/"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:title" content="Ibrahim Ali Ghanim | Engineer and Creative"><meta property="og:description" content="One person, two sides. Automation, SCADA and robotics; film, motion design and photography."><meta property="og:type" content="website"><meta property="og:url" content="https://ibrahim4u.cfd/"><meta property="og:image" content="https://ibrahim4u.cfd/og-preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="media/figure/figure.glb" as="fetch" crossorigin>
+<link rel="modulepreload" href="js/shared-5UVMU2T5.js"><link rel="modulepreload" href="js/shared-FPDPT4TJ.js"><link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/home.css"><script type="module" src="js/home.js"></script>
 </head>
 <body>
-<header class="header"><div class="container nav">
-<a class="brand" href="#home"><span class="brand-mark">IA</span><strong>Ibrahim Ali Ghanim</strong></a>
-<nav class="nav-links"><a href="#about">About</a><a href="#leadership">Leadership</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-</div></header>
-
+<canvas id="world" aria-hidden="true"></canvas>
+<div class="word" aria-hidden="true"><p class="w w-eng"><i>E</i><i>N</i><i>G</i><i>I</i><i>N</i><i>E</i><i>E</i><i>R</i></p><p class="w w-cre"><i>C</i><i>R</i><i>E</i><i>A</i><i>T</i><i>I</i><i>V</i><i>E</i></p></div>
+<div class="still" aria-hidden="true"><img class="s-eng" src="media/figure/engineer.webp" alt="" width="1120" height="948"><img class="s-cre" src="media/figure/creative.webp" alt="" width="1120" height="948" loading="lazy"></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header class="top"><h1>Ibrahim Ali Ghanim<span>Mechatronics engineer and visual creator, Baghdad</span></h1><nav aria-label="Quick links"><a href="cv/Ibrahim_Ali_Ghanim.pdf">CV</a><a href="mailto:ibrahim.ali.ghanim@gmail.com">Email</a></nav></header>
 <main>
-<section class="hero" id="home"><div class="container hero-grid">
-<div>
-<div class="hello">HELLO, I'M</div>
-<h1>Ibrahim Ali<br>Ghanim</h1>
-<div class="hero-role">MECHATRONICS ENGINEER</div>
-<div class="hero-focus">Automation <b>•</b> SCADA <b>•</b> AI <b>•</b> Backend Systems</div>
-<p class="hero-summary">I build practical engineering solutions across automation, SCADA, backend systems, AI and embedded technologies. I am also the founder of a digital application in the Iraqi market, with previous experience as <strong>K12NET Representative in Iraq</strong>.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="#work">View Selected Work →</a><a class="btn" href="cv/Ibrahim_Ali_Ghanim.pdf" target="_blank" rel="noopener">Download CV ↗</a></div>
-<div class="socials"><a href="https://www.linkedin.com/in/ibrahimalighanem/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ibrahimzr" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/7zr.9/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@7zr9" target="_blank" rel="noopener">YouTube</a><a href="mailto:ibrahim.ali.ghanim@gmail.com">Email</a></div>
-</div>
-<div class="portrait-stage"><div class="portrait-bg"></div><div class="portrait-card"><img src="profile.png" alt="Ibrahim Ali Ghanim"></div></div>
-</div></section>
-
-<section class="section about" id="about"><div class="container about-grid">
-<div><div class="kicker">About</div><h2 class="about-title">System integration is <span>my strength.</span></h2><p class="about-copy">Mechatronics Engineering graduate from the University of Baghdad, focused on building integrated engineering systems that combine industrial automation, control, intelligent software, embedded systems, backend services and real-time monitoring. I develop practical prototypes and industrial simulations that connect hardware, software, communication and data within one complete system.</p></div>
-<div class="focus-list">
-<div class="focus"><span>01</span><div><h3>Industrial Automation & Control</h3><p>PLC · SCADA/HMI · Ignition · Modbus · Factory I/O · Industrial Integration</p></div></div>
-<div class="focus"><span>02</span><div><h3>AI & Intelligent Systems</h3><p>Computer Vision · Anomaly Detection · Intelligent Dashboards · Real-Time APIs</p></div></div>
-<div class="focus"><span>03</span><div><h3>Backend, Embedded & Robotics</h3><p>FastAPI · Flask · REST APIs · ESP32 · Sensors · BCI · Robotics · IoT Integration</p></div></div>
-</div>
-<div class="stats"><div class="stat"><strong>2+ Years</strong><span>Hands-on engineering project experience</span></div><div class="stat"><strong>Top 10%</strong><span>Academic rank</span></div><div class="stat"><strong>2026</strong><span>B.Sc. Mechatronics Engineering</span></div></div>
-</div></section>
-
-<section class="section" id="leadership"><div class="container">
-<div class="section-head"><div><div class="kicker">Leadership & Representation</div><h2>Building beyond engineering.</h2></div><p>Technical leadership, product direction and representation roles alongside engineering work.</p></div>
-<div class="lead-grid">
-<article class="lead-card"><div class="lead-top"><div><small>FOUNDER</small><h3>Digital Application — Iraqi Market</h3></div><span class="pill">Iraq</span></div><p>Founder of a digital application in the Iraqi market.</p><div class="lead-facts"><span>Founder</span><span>Digital Product</span></div></article>
-<article class="lead-card"><div class="lead-top"><div><small>REPRESENTATION</small><h3>K12NET Representative — Iraq</h3></div><span class="pill">Iraq</span></div><p>Worked with K12NET as its representative in Iraq for seven months, supporting local representation, communication and relationship development during the engagement.</p><div class="lead-facts"><span>Local Representation</span><span>Communication</span><span>Relationship Development</span></div></article>
-</div></div></section>
-
-<section class="section" id="work"><div class="container">
-<div class="section-head"><div><div class="kicker">Featured Work</div><h2>Selected engineering projects.</h2></div><p>Industrial automation, SCADA, AI-enabled monitoring and multidisciplinary systems with practical integration and validation.</p></div>
-<div class="featured-grid">
-<article class="featured-card"><div class="featured-media"><img src="assets/po-scada-cover.svg" alt="PO-SCADA Pipeline Operations SCADA System"></div><div class="featured-body"><div class="meta">SCADA · INDUSTRIAL AUTOMATION · VALIDATION</div><h3>PO-SCADA — Pipeline Operations SCADA System</h3><p>Three-layer SCADA testbed integrating Factory I/O, Node-RED and Ignition Perspective with process protection, historian, alarms, diagnostics, security and audit.</p><div class="tech"><span>Ignition 8.3</span><span>Node-RED</span><span>Factory I/O</span><span>Modbus TCP</span><span>OPC UA</span><span>PostgreSQL</span></div><a class="card-link" href="https://github.com/ibrahimzr/PO-SCADA" target="_blank" rel="noopener">View GitHub project ↗</a></div></article>
-<article class="featured-card"><div class="featured-media"><img src="site-image-1.png" alt="PetroSafe AI project"></div><div class="featured-body"><div class="meta">INDUSTRIAL IIOT · AI</div><h3>PetroSafe AI — Industrial Tank Safety & Anomaly Detection</h3><p>Industrial tank monitoring and control combining fail-safe process logic, real-time supervision and temporal anomaly detection.</p><div class="tech"><span>Factory I/O</span><span>Node-RED</span><span>Modbus TCP</span><span>Python</span><span>FastAPI</span></div></div></article>
-<article class="featured-card"><div class="featured-media"><img src="site-image-2.png" alt="Brain Computer Interface vehicle project"></div><div class="featured-body"><div class="meta">PHYSICAL TEAM PROJECT · ROBOTICS</div><h3>Smart Ground Vehicle via Brain-Computer Interface</h3><p>Graduation project integrating EEG-based brain commands, embedded vehicle control, mobile interaction and obstacle detection.</p><div class="tech"><span>Emotiv EPOC X</span><span>Python</span><span>ESP32</span><span>Robotics</span></div></div></article>
-<article class="featured-card"><div class="featured-media"><img src="site-image-3.png" alt="NeuroGuard industrial AI project"></div><div class="featured-body"><div class="meta">COMPUTER VISION · INDUSTRIAL CONTROL</div><h3>NeuroGuard 4.0 — AI + IIoT + SCADA + PLC</h3><p>Real-time visual inspection connecting computer vision, industrial control, JSON communication and SCADA alarms.</p><div class="tech"><span>Computer Vision</span><span>Python</span><span>Node-RED</span><span>SCADA</span><span>PLC</span></div></div></article>
-</div></div></section>
-
-<section class="section" id="experience"><div class="container">
-<div class="section-head"><div><div class="kicker">Experience</div><h2>Technical experience.</h2></div><p>Hands-on engineering projects supported by industrial internships, technical training, leadership and representation.</p></div>
-<div class="exp-list">
-<div class="exp"><div><h3>SCADA & Electrical Systems Intern</h3><div class="org">Ministry of Electricity — Rusafa Directorate</div></div><div><time>Jul–Aug 2025 · Baghdad, Iraq</time><p>Exposure to SCADA control-room monitoring, alarms, electrical panels and centralized industrial supervision.</p><div class="mini"><span>SCADA</span><span>Electrical Systems</span><span>Industrial Monitoring</span></div></div></div>
-<div class="exp"><div><h3>Instrumentation & Maintenance Trainee</h3><div class="org">Alchemy Scientific</div></div><div><time>Jun–Jul 2026 · Baghdad, Iraq</time><p>Calibration, functional testing and basic troubleshooting of laboratory and water-quality instrumentation.</p><div class="mini"><span>Instrumentation</span><span>Calibration</span><span>Maintenance</span></div></div></div>
-<div class="exp"><div><h3>Founder</h3><div class="org">Digital Application — Iraqi Market</div></div><div><time>Current</time><p>Founder of a digital application in the Iraqi market.</p><div class="mini"><span>Product Development</span><span>Leadership</span></div></div></div>
-<div class="exp"><div><h3>K12NET Representative — Iraq</h3><div class="org">K12NET</div></div><div><time>May–Nov 2025 · Iraq · 7 months</time><p>Worked with K12NET as its representative in Iraq, supporting local representation, communication and relationship development throughout the seven-month engagement.</p><div class="mini"><span>Representation</span><span>Communication</span><span>Partnerships</span></div></div></div>
-</div></div></section>
-
-<section class="section" id="skills"><div class="container">
-<div class="section-head"><div><div class="kicker">Skills</div><h2>Technical toolkit.</h2></div><p>Core tools used across automation, IIoT, intelligent software, backend engineering and embedded systems.</p></div>
-<div class="tool-grid">
-<div class="tool"><span>01</span><h3>Automation & Control</h3><p>Siemens S7-1200 · TIA Portal · WinCC · Ignition 8.3 · SCADA/HMI · Factory I/O</p></div>
-<div class="tool"><span>02</span><h3>Industrial Communication & IIoT</h3><p>Modbus TCP · OPC UA · MQTT · Node-RED · REST APIs · JSON/HTTP</p></div>
-<div class="tool"><span>03</span><h3>AI, Vision & Backend Software</h3><p>Python · OpenCV · Scikit-learn · FastAPI · Flask · REST APIs · Backend Logic · JavaScript</p></div>
-<div class="tool"><span>04</span><h3>Embedded Systems & Robotics</h3><p>ESP32 · Arduino · Raspberry Pi · BCI · Mobile Robotics · Sensors</p></div>
-</div></div></section>
-
-<section class="section"><div class="container edu"><div><div class="kicker">Education</div><h2>B.Sc. Mechatronics Engineering<br>University of Baghdad</h2></div><div class="edu-facts"><span>Graduated <strong>2026</strong></span><span>Rank <strong>9/90</strong></span><span><strong>Top 10%</strong></span></div></div></section>
-
-<section class="section" id="projects"><div class="container">
-<div class="section-head"><div><div class="kicker">Project Library</div><h2>More projects.</h2></div><p>Additional work across SCADA, automation, backend development, AI, robotics and IIoT.</p></div>
-<div class="projects">
-<article class="project"><small>SCADA · AUTOMATION</small><h3>PO-SCADA</h3><p>Validated pipeline SCADA testbed with 41 passed tests, 24/24 integrated FAT and three closed corrective actions.</p><a href="https://github.com/ibrahimzr/PO-SCADA" target="_blank" rel="noopener">GitHub ↗</a></article>
-<article class="project"><small>BACKEND ENGINEERING</small><h3>Zain Backend Project</h3><p>Backend engineering project for a Zain-related use case, focused on server-side logic, API structure, data flow and reliable service behavior.</p></article>
-<article class="project"><small>AUTOMATION · SCADA</small><h3>Smart Conveyor Control & SCADA System</h3><p>Ignition, Modbus TCP, Node-RED and Factory I/O with alarms, historian, production logging and fault handling.</p></article>
-<article class="project"><small>AI & VISION</small><h3>VisionSort AI</h3><p>Computer-vision workflow for industrial object detection, sorting and live monitoring.</p></article>
-<article class="project"><small>IIOT · EMBEDDED</small><h3>Smart Industrial IIoT Mini Factory</h3><p>Integrated mini-factory combining HMI, Node-RED, ESP32, Factory I/O and robotics.</p></article>
-<article class="project"><small>AUTOMATION SERIES</small><h3>Industry 4.0 Automation Lab</h3><p>PLC/HMI integration, smart sorting and warehouse automation with sensors, conveyors, elevator and robotic arm.</p></article>
-<article class="project"><small>ROBOTICS</small><h3>Mobile Robot Path Planning</h3><p>ESP32 control, encoder odometry, obstacle avoidance, Wi-Fi telemetry and MATLAB path visualization.</p></article>
-<article class="project"><small>SOFTWARE</small><h3>Engineering Job Matching Automation System</h3><p>Python-based automation pipeline for collecting, filtering, scoring and organizing engineering job opportunities.</p></article>
-</div></div></section>
-
-<section class="section contact" id="contact"><div class="container">
-<div class="contact-grid"><div><div class="kicker">Contact</div><h2>Let’s connect.</h2><p>Interested in automation, SCADA, intelligent systems, backend engineering or multidisciplinary technology work? Feel free to reach out.</p></div>
-<div class="contact-links"><a href="mailto:ibrahim.ali.ghanim@gmail.com">Email <span>ibrahim.ali.ghanim@gmail.com ↗</span></a><a href="https://www.linkedin.com/in/ibrahimalighanem/" target="_blank" rel="noopener">LinkedIn <span>Professional Profile ↗</span></a><a href="https://github.com/ibrahimzr" target="_blank" rel="noopener">GitHub <span>@ibrahimzr ↗</span></a><a href="https://www.youtube.com/@7zr9" target="_blank" rel="noopener">YouTube <span>@7zr9 ↗</span></a></div></div>
-<div class="footer"><span>© 2026 Ibrahim Ali Ghanim</span><span>Mechatronics Engineer · Baghdad, Iraq</span></div>
-</div></section>
+<a class="pick pick-eng" href="engineering/"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4M11 5l-7 7 7 7"/></svg>Engineer</b><span>Automation, SCADA, robotics</span></a>
+<a class="pick pick-cre" href="creative/"><b>Creative<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></b><span>Film, motion, photography</span></a>
 </main>
-</body>
-</html>
+</body></html>
